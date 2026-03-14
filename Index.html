@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Initiative. CEO Update · Optimize Wealth Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:     #0B1527;
+  --navy2:    #12203D;
+  --navy3:    #1C2E4A;
+  --gold:     #C49A3C;
+  --gold-lt:  #F9F3E8;
+  --gold-mid: rgba(196,154,60,0.15);
+  --teal:     #1A8577;
+  --teal-lt:  #EAF4F2;
+  --bg:       #F4F2EC;
+  --bg2:      #EDEBE4;
+  --white:    #FFFFFF;
+  --ink:      #1B2438;
+  --ink2:     #3D4B63;
+  --ink3:     #7B8A9E;
+  --border:   rgba(27,36,56,0.09);
+  --border2:  rgba(27,36,56,0.05);
+  --shadow:   0 1px 4px rgba(11,21,39,0.06), 0 4px 16px rgba(11,21,39,0.05);
+  --shadow-md:0 2px 8px rgba(11,21,39,0.08), 0 8px 32px rgba(11,21,39,0.07);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  background:rgba(11,21,39,0.97);backdrop-filter:blur(16px);
+  height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;
+}
+.nav-brand{
+  display:flex;align-items:center;gap:12px;
+  font-family:'Cormorant Garamond',serif;font-size:15px;color:#fff;letter-spacing:0.02em;font-weight:600;
+}
+.nav-brand .sep{color:rgba(255,255,255,0.3)}
+.nav-links{display:flex;gap:2px}
+.nav-links a{
+  text-decoration:none;color:rgba(255,255,255,0.55);font-size:12px;font-weight:500;
+  padding:5px 14px;border-radius:4px;transition:all .2s;letter-spacing:0.02em;
+}
+.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,0.1)}
+.nav-badge{
+  font-size:11px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;
+  background:rgba(196,154,60,0.18);color:var(--gold);
+  border:1px solid rgba(196,154,60,0.3);padding:3px 12px;border-radius:3px;
+}
+
+/* SECTIONS */
+.section{padding:120px 56px 96px;max-width:1160px;margin:0 auto}
+.section-dark{background:var(--navy);padding:0}
+.section-mid{background:var(--bg2)}
+
+.eyebrow{
+  font-size:10px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:10px;
+}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4vw,54px);line-height:1.1;color:var(--navy);margin-bottom:12px;font-weight:600}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,36px);color:var(--navy);line-height:1.2;margin-bottom:10px;font-weight:600}
+h3{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px;letter-spacing:0.01em}
+.lead{font-size:15px;color:var(--ink2);max-width:600px;line-height:1.75;font-weight:400}
+
+/* PILLS */
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:700;padding:3px 10px;border-radius:3px;letter-spacing:0.06em;text-transform:uppercase}
+.pill-gold{background:var(--gold-mid);color:var(--gold);border:1px solid rgba(196,154,60,0.25)}
+.pill-navy{background:var(--navy);color:#fff}
+.pill-muted{background:var(--bg2);color:var(--ink3);border:1px solid var(--border)}
+.pill-teal{background:var(--teal-lt);color:var(--teal);border:1px solid rgba(26,133,119,0.2)}
+
+/* RULE */
+hr{border:none;border-top:1px solid var(--border);margin:72px 0}
+
+/* STAT ROW */
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px;margin-bottom:48px}
+.stat-box{background:var(--white);padding:30px 28px}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:38px;color:var(--navy);line-height:1;font-weight:600}
+.stat-n.gold{color:var(--gold)}
+.stat-l{font-size:11px;color:var(--ink3);font-weight:500;text-transform:uppercase;letter-spacing:0.07em;margin-top:4px}
+
+/* PHASE TILES */
+.phase-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--border);background:var(--border)}
+.phase-tile{background:var(--white);padding:40px 36px;position:relative;overflow:hidden}
+.phase-tile.done{background:var(--navy)}
+.phase-tile.now{background:var(--white)}
+.phase-tile.next{background:var(--bg)}
+.phase-label{font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px}
+.phase-tile.done .phase-label{color:rgba(255,255,255,0.4)}
+.phase-tile.now .phase-label{color:var(--gold)}
+.phase-tile.next .phase-label{color:var(--ink3)}
+.phase-name{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;line-height:1.2;margin-bottom:4px}
+.phase-tile.done .phase-name{color:#fff}
+.phase-tile.now .phase-name{color:var(--navy)}
+.phase-tile.next .phase-name{color:var(--ink2)}
+.phase-period{font-size:11px;font-weight:500;margin-bottom:18px}
+.phase-tile.done .phase-period{color:rgba(255,255,255,0.4)}
+.phase-tile.now .phase-period{color:var(--ink3)}
+.phase-tile.next .phase-period{color:var(--ink3)}
+.phase-list{list-style:none;display:flex;flex-direction:column;gap:11px}
+.phase-list li{font-size:12.5px;display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.phase-tile.done .phase-list li{color:rgba(255,255,255,0.6)}
+.phase-tile.now .phase-list li{color:var(--ink2)}
+.phase-tile.next .phase-list li{color:var(--ink3)}
+.phase-list li .marker{flex-shrink:0;margin-top:3px;width:5px;height:5px;border-radius:50%}
+.phase-tile.done .marker{background:var(--gold);opacity:0.7}
+.phase-tile.now .marker{background:var(--gold)}
+.phase-tile.next .marker{background:var(--ink3);opacity:0.5}
+
+/* PROGRESS */
+.prog-wrap{margin-top:20px}
+.prog-label{display:flex;justify-content:space-between;font-size:10px;color:var(--ink3);margin-bottom:5px;font-weight:500}
+.prog-track{height:3px;background:var(--bg2);overflow:hidden}
+.prog-fill{height:100%;background:var(--gold);width:64%}
+
+/* KYC GRID */
+.kyc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--border);background:var(--border)}
+.kyc-card{background:var(--white);padding:38px 36px}
+.kyc-card.featured{background:linear-gradient(135deg,#fdf8ed 0%,#fff 60%)}
+
+/* UC TABLE */
+.uc-table{width:100%;border-collapse:collapse}
+.uc-table th{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.09em;color:var(--ink3);padding:14px 20px;text-align:left;white-space:nowrap;background:rgba(27,36,56,0.03)}
+.uc-table td{padding:26px 24px;border-bottom:1px solid var(--border2);font-size:13px;color:var(--ink2);vertical-align:top;line-height:1.7;text-align:left}
+.uc-table td:last-child{padding:20px 24px}
+.impact-list{list-style:none;display:flex;flex-direction:column;gap:7px;margin:0;padding:0;text-align:left;width:100%}
+.impact-list li{font-size:12px;color:var(--ink2);line-height:1.55;text-align:left;padding-left:13px;position:relative}
+.impact-list li::before{content:'';position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:var(--teal)}
+.impact-dot{display:none}
+.uc-table tr:last-child td{border-bottom:none}
+.uc-table td:first-child{color:var(--ink);font-weight:600}
+
+/* FN BADGES */
+.fn{font-size:9px;font-weight:700;padding:2px 7px;border-radius:2px;letter-spacing:0.05em;white-space:nowrap;text-transform:uppercase}
+.fn-comp{background:#EBF0FB;color:#2D5FA6}
+.fn-bd{background:var(--teal-lt);color:var(--teal)}
+.fn-inv{background:#F0EBF8;color:#6B3FA0}
+.fn-ops{background:var(--gold-mid);color:#9A6B00}
+.fn-mkt{background:#FCEEF5;color:#B0327A}
+.fn-cd{background:#FEF3EB;color:#C05C20}
+
+/* IMPACT 2x2 */
+.matrix-wrap{position:relative;margin-top:32px}
+.matrix-grid{
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;
+  gap:1px;background:var(--border);border:1px solid var(--border);
+  height:640px;
+}
+.quadrant{background:var(--white);padding:20px;position:relative;overflow:hidden}
+.quadrant.q-tl{background:#f8f9fb}
+.quadrant.q-tr{background:linear-gradient(135deg,#fdf8ed 0%,#fff 100%)}
+.quadrant.q-bl{background:#f4f8f4}
+.quadrant.q-br{background:linear-gradient(135deg,#f0ebf8 0%,#fff 100%)}
+.q-label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:12px}
+.q-tl .q-label{color:#2D5FA6}.q-tr .q-label{color:var(--gold)}.q-bl .q-label{color:var(--teal)}.q-br .q-label{color:#6B3FA0}
+.q-axis{font-size:9px;color:var(--ink3);font-weight:500;letter-spacing:0.04em;margin-bottom:14px;border-bottom:1px solid var(--border2);padding-bottom:8px}
+.uc-chip{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11px;font-weight:500;color:var(--ink);
+  background:#fff;border:1px solid var(--border);border-radius:3px;
+  padding:4px 9px;margin:3px 3px;box-shadow:var(--shadow);
+  line-height:1.3;
+}
+.uc-chip .chip-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.uc-chip.kyc .chip-dot{background:var(--gold)}
+.uc-chip.sales .chip-dot{background:var(--teal)}
+.uc-chip.comp .chip-dot{background:#2D5FA6}
+.uc-chip.inv .chip-dot{background:#6B3FA0}
+.uc-chip.mkt .chip-dot{background:#B0327A}
+.uc-chips{display:flex;flex-wrap:wrap;align-content:flex-start}
+
+/* Axis labels on 2x2 */
+.matrix-axis-x{text-align:center;margin-top:8px;font-size:10px;font-weight:600;color:var(--ink3);letter-spacing:0.08em;text-transform:uppercase}
+.matrix-axis-y{
+  position:absolute;left:-32px;top:50%;transform:translateY(-50%) rotate(-90deg);
+  font-size:10px;font-weight:600;color:var(--ink3);letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;
+}
+.axis-wrap{position:relative;display:flex;align-items:center}
+.axis-y-label{
+  writing-mode:vertical-rl;text-orientation:mixed;transform:rotate(180deg);
+  font-size:10px;font-weight:600;color:var(--ink3);letter-spacing:0.1em;text-transform:uppercase;
+  padding-right:8px;flex-shrink:0;
+}
+
+/* GROUP BLOCKS - Page 2 */
+.group-block{margin-bottom:52px;border:1px solid var(--border);background:var(--border)}
+.group-head{
+  display:flex;align-items:center;gap:14px;padding:14px 22px;
+}
+.group-head .gh-icon{width:36px;height:36px;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.gh-title{font-size:13px;font-weight:700;letter-spacing:0.01em}
+.gh-sub{font-size:11.5px;color:var(--ink3);margin-top:1px}
+.group-body{background:var(--white);padding:0}
+
+/* PIPELINE WORKFLOW */
+.pipeline-flow{
+  display:grid;grid-template-columns:1fr 32px 1fr 32px 1fr;
+  padding:24px 24px 20px;background:var(--bg2);border-bottom:1px solid var(--border);
+  align-items:start;gap:0;
+}
+.pipe-stage{}
+.pipe-stage-head{font-size:8.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--border)}
+.pipe-stage-head.s1{color:var(--teal);border-color:rgba(26,133,119,0.25)}
+.pipe-stage-head.s2{color:var(--gold);border-color:rgba(196,154,60,0.25)}
+.pipe-stage-head.s3{color:#6B3FA0;border-color:rgba(107,63,160,0.25)}
+.pipe-card{
+  background:var(--white);border:1px solid var(--border);padding:10px 12px;margin-bottom:6px;
+}
+.pipe-card .pc-name{font-size:11.5px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.pipe-card .pc-desc{font-size:10.5px;color:var(--ink3);line-height:1.5}
+.pipe-arrow{display:flex;align-items:center;justify-content:center;padding-top:32px;color:var(--ink3)}
+
+/* GOVERNANCE */
+.gov-inner{max-width:1140px;margin:0 auto;padding:96px 40px 72px}
+.gov-inner .eyebrow{color:var(--gold)}
+.gov-inner h1,.gov-inner h2{color:#fff}
+.gov-inner .lead{color:rgba(255,255,255,0.55)}
+
+.why-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.08);margin-top:28px}
+.why-box{background:rgba(255,255,255,0.04);padding:34px 30px}
+.why-box .wb-icon{width:38px;height:38px;border-radius:4px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;flex-shrink:0}
+.why-box h4{font-size:13px;font-weight:700;color:#fff;margin-bottom:6px}
+.why-box p{font-size:12px;color:rgba(255,255,255,0.5);line-height:1.65}
+
+.pillar-row{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.08);margin-top:40px}
+.pillar-5{grid-column:1/-1}
+.pillar{background:rgba(255,255,255,0.04);padding:38px 32px;display:flex;gap:26px;align-items:flex-start}
+.pillar .p-icon{width:44px;height:44px;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.p-num{font-family:'Cormorant Garamond',serif;font-size:11px;font-weight:600;color:rgba(255,255,255,0.3);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:4px}
+.p-title{font-size:14px;font-weight:700;color:#fff;margin-bottom:8px}
+.p-body{font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65}
+.p-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.p-tag{font-size:9.5px;font-weight:600;padding:2px 8px;border-radius:2px;background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.45);border:1px solid rgba(255,255,255,0.1);letter-spacing:0.03em}
+
+/* NEXT STEPS */
+.steps-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.08);margin-top:28px}
+.step-box{background:rgba(255,255,255,0.04);padding:36px 28px}
+.step-when{font-size:9px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:12px}
+.step-title{font-size:14px;font-weight:700;color:#fff;margin-bottom:8px;font-family:'Cormorant Garamond',serif;font-size:16px}
+.step-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.step-list li{font-size:12px;color:rgba(255,255,255,0.5);display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.step-list li::before{content:'→';flex-shrink:0;color:rgba(255,255,255,0.25)}
+
+
+/* ACCORDION */
+.stage-toggle{cursor:pointer;user-select:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.stage-toggle:hover{filter:brightness(1.08)}
+.stage-chevron{transition:transform .25s;flex-shrink:0}
+.stage-body{overflow:hidden;transition:max-height .3s ease,opacity .25s ease;max-height:2000px;opacity:1}
+.stage-body.collapsed{max-height:0;opacity:0}
+
+/* CALLOUT */
+.callout{padding:14px 18px;font-size:12.5px;line-height:1.6}
+.callout-gold{background:var(--gold-mid);border:1px solid rgba(196,154,60,0.22);color:#7A5A1A}
+.callout-gold strong{color:var(--navy)}
+.callout-teal{background:var(--teal-lt);border:1px solid rgba(26,133,119,0.2);color:var(--teal)}
+.callout-teal strong{color:var(--navy)}
+
+/* FOOTER */
+footer{background:var(--navy);border-top:1px solid rgba(255,255,255,0.05);padding:20px 40px;display:flex;justify-content:space-between;align-items:center}
+footer p{font-size:11px;color:rgba(255,255,255,0.3)}
+
+[id]{scroll-margin-top:66px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.fu{animation:fadeUp .5s ease both}
+.d1{animation-delay:.06s}.d2{animation-delay:.13s}.d3{animation-delay:.2s}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">
+    <span>Optimize Wealth Management</span>
+    <span class="sep">/</span>
+    <span style="color:rgba(255,255,255,0.55);font-family:'Inter',sans-serif;font-size:12px;font-weight:400">AI Initiative · Progress Update</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:10px">
+    <div class="nav-links">
+      <a href="#p1" class="active">The Journey</a>
+      <a href="#p2">Use Case Overview</a>
+      <a href="#p3">Phase 2 Detail</a>
+      <a href="#p4">What's Next</a>
+    </div>
+    <span class="nav-badge">Phase 2 Active</span>
+  </div>
+</nav>
+
+
+<!-- ══════════════════ PAGE 1. OVERVIEW ══════════════════ -->
+<div id="p1">
+<div class="section fu">
+
+  <div style="display:flex;gap:8px;align-items:center;margin-bottom:28px">
+    <span class="pill pill-navy">Progress Update</span>
+    <span class="pill pill-muted">March 2026</span>
+    <span class="pill pill-muted">Prepared by Inscend AI</span>
+  </div>
+
+  <h1 class="fu">AI Initiative<br><em style="color:var(--gold);font-style:italic">Phase 2 Progress Update</em></h1>
+  <p class="lead fu d1" style="margin-bottom:0">Discovery is done. 42 use cases identified, 15 now in design. Phase 2 wraps April 10. The decisions that follow determine how fast Optimize moves from specification to live systems.</p>
+
+  <!-- STATS -->
+  <div class="stat-row fu d2">
+    <div class="stat-box"><div class="stat-n gold">42</div><div class="stat-l">Opportunities Identified</div></div>
+    <div class="stat-box"><div class="stat-n">$700K+</div><div class="stat-l">Est. Annual Value (CAD)</div></div>
+    <div class="stat-box"><div class="stat-n">15</div><div class="stat-l">Use Cases in Development</div></div>
+    <div class="stat-box"><div class="stat-n">5</div><div class="stat-l">Business Functions Covered</div></div>
+  </div>
+
+  <!-- PHASE TILES -->
+  <div class="phase-row fu d3" style="grid-template-columns:1fr 1fr">
+
+    <!-- PHASE 1 -->
+    <div class="phase-tile done">
+      <div class="phase-label">Phase 1 · Complete · Nov 2025</div>
+      <div class="phase-name">Discovery &amp; Mapping</div>
+      <div class="phase-period">8 weeks · Inscend + Optimize</div>
+      <ul class="phase-list">
+        <li><span class="marker"></span>Workshops across all 5 business functions</li>
+        <li><span class="marker"></span>42 use cases identified and catalogued</li>
+        <li><span class="marker"></span>Prioritized into Accelerate, Prepare First, and Opportunistic</li>
+        <li><span class="marker"></span>Over $700K in estimated annual value identified</li>
+      </ul>
+    </div>
+
+    <!-- PHASE 2 -->
+    <div class="phase-tile now" style="border-left:1px solid var(--border)">
+      <div class="phase-label">Phase 2 · In Progress · Jan to Apr 2026</div>
+      <div class="phase-name">Design &amp; Specification</div>
+      <div class="phase-period">11 weeks · Inscend-led</div>
+      <ul class="phase-list">
+        <li><span class="marker"></span>Technical specs and requirements for all 15 use cases in development</li>
+        <li><span class="marker"></span>10 connected use cases forming an AI-powered sales pipeline</li>
+        <li><span class="marker"></span>KYC automation via Persona, highest-value path confirmed</li>
+        <li><span class="marker"></span>Data readiness, system mapping, and risk register in progress</li>
+      </ul>
+      <div class="prog-wrap">
+        <div class="prog-label"><span>Progress</span><span style="color:var(--gold);font-weight:600">Week 7 of 11 · ~64%</span></div>
+        <div class="prog-track"><div class="prog-fill"></div></div>
+      </div>
+    </div>
+
+  </div>
+
+
+</div>
+</div>
+
+
+<!-- ══════════════════ PAGE 2. USE CASE ZONE MAP ══════════════════ -->
+<div id="p2">
+<div class="section">
+
+  <div class="eyebrow">Phase 2 · Use Case Overview</div>
+  <h2>Phase 2 Use Cases at a Glance</h2>
+  <p class="lead" style="margin-bottom:36px">Thirteen use cases actively in development across four focus areas. Two not yet started. The AI-powered sales pipeline is the largest cluster, spanning the full advisor acquisition lifecycle.</p>
+
+  <!-- ZONE MAP CANVAS -->
+  <div style="display:grid;grid-template-rows:auto auto;gap:1px;background:var(--border)">
+
+    <!-- TOP ROW: KYC + SALES PIPELINE (full width) -->
+    <div style="display:grid;grid-template-columns:300px 1fr;gap:1px;background:var(--border);align-items:stretch">
+
+      <!-- ZONE A: KYC & COMPLIANCE -->
+      <div style="background:var(--white);padding:0;overflow:hidden;display:flex;flex-direction:column;height:100%">
+        <div style="background:linear-gradient(135deg,#1C2E4A 0%,#243550 100%);padding:28px 26px;display:flex;align-items:center;gap:10px">
+          <div style="width:38px;height:38px;border-radius:3px;background:rgba(196,154,60,0.18);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1" fill="var(--gold)" stroke="none"/></svg>
+          </div>
+          <div>
+            <div style="font-size:11px;font-weight:700;color:#fff;letter-spacing:0.04em">KYC &amp; Compliance</div>
+            <div style="font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px">Operations · Compliance</div>
+          </div>
+          <span style="margin-left:auto;font-size:9px;font-weight:700;background:rgba(196,154,60,0.2);color:var(--gold);padding:3px 8px;border:1px solid rgba(196,154,60,0.3);letter-spacing:0.07em;text-transform:uppercase">Highest Value</span>
+        </div>
+        <div style="padding:26px 24px;flex:1;display:flex;flex-direction:column;gap:18px">
+          <!-- UC Card -->
+          <div style="border:1px solid var(--border);padding:13px 15px;background:var(--gold-mid);border-color:rgba(196,154,60,0.2)">
+            <div style="display:flex;align-items:center;gap:7px;margin-bottom:5px">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <span style="font-size:12.5px;font-weight:700;color:var(--ink)">KYC Account Opening</span>
+            </div>
+            <div style="font-size:11px;color:var(--ink3);line-height:1.55;padding-left:19px">Automates identity verification, document collection, and sanctions screening via Persona. Onboarding time moves from days to hours.</div>
+            <div style="display:flex;gap:5px;margin-top:8px;padding-left:19px">
+              <span style="font-size:9.5px;background:rgba(196,154,60,0.12);color:#9A6B00;padding:2px 7px;border:1px solid rgba(196,154,60,0.2)">↓ Processing time</span>
+              <span style="font-size:9.5px;background:rgba(196,154,60,0.12);color:#9A6B00;padding:2px 7px;border:1px solid rgba(196,154,60,0.2)">↓ Compliance cost</span>
+            </div>
+          </div>
+          <div style="border:1px solid var(--border);padding:13px 15px">
+            <div style="display:flex;align-items:center;gap:7px;margin-bottom:5px">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2D5FA6" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span style="font-size:12.5px;font-weight:700;color:var(--ink)">Suitability Intake</span>
+            </div>
+            <div style="font-size:11px;color:var(--ink3);line-height:1.55;padding-left:19px">Transcribes PM suitability review calls, auto-populates HubSpot fields, checks the portfolio selection against the matrix, and routes a draft note to the PM for sign-off.</div>
+            <div style="display:flex;gap:5px;margin-top:8px;padding-left:19px">
+              <span style="font-size:9.5px;background:#EBF0FB;color:#2D5FA6;padding:2px 7px;border:1px solid rgba(45,95,166,0.15)">↓ Manual compliance review time</span>
+              <span style="font-size:9.5px;background:#EBF0FB;color:#2D5FA6;padding:2px 7px;border:1px solid rgba(45,95,166,0.15)">↓ Non-standard assignment risk</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZONE B: AI-POWERED SALES PIPELINE (large) -->
+      <div style="background:var(--white);overflow:hidden">
+        <div style="background:linear-gradient(135deg,#0D3B33 0%,#134D43 100%);padding:28px 26px;display:flex;align-items:center;gap:10px">
+          <div style="width:38px;height:38px;border-radius:3px;background:rgba(26,133,119,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div>
+            <div style="font-size:11px;font-weight:700;color:#fff;letter-spacing:0.04em">AI-Powered Sales Pipeline</div>
+            <div style="font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px">Business Development and Corporate Development · Ten use cases across the full advisor acquisition lifecycle</div>
+          </div>
+        </div>
+        <!-- PIPELINE VISUAL -->
+        <div style="padding:28px 26px;background:rgba(26,133,119,0.02)">
+          <div style="display:grid;grid-template-columns:1fr 22px 1.4fr 22px 1fr;gap:0;align-items:start">
+
+            <!-- STAGE 1: BEFORE -->
+            <div>
+              <div style="font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--teal);padding-bottom:8px;margin-bottom:10px;border-bottom:2px solid var(--teal)">① Before · Lead Gen &amp; Enrichment</div>
+              <div style="display:flex;flex-direction:column;gap:7px">
+                <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--teal);padding:10px 12px">
+                  <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">Contact Validation &amp; Enrichment</div>
+                  <div style="font-size:10px;color:var(--ink3);line-height:1.5">AI validates and enriches contact data across 200+ daily dials. Clean data is what makes every downstream AI use case reliable.</div>
+                </div>
+                <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--teal);padding:10px 12px">
+                  <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">Advisor Movement Monitoring</div>
+                  <div style="font-size:10px;color:var(--ink3);line-height:1.5">Tracks CSA registration changes to detect advisor departures and dealer movements before competitors act.</div>
+                </div>
+                <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--teal);padding:10px 12px">
+                  <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">Predictive Lead Scoring</div>
+                  <div style="font-size:10px;color:var(--ink3);line-height:1.5">ML model ranks every lead by conversion probability and AUM potential. Highest-priority leads route to reps automatically.</div>
+                </div>
+                <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid var(--teal);padding:10px 12px">
+                  <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">No-Show Prevention</div>
+                  <div style="font-size:10px;color:var(--ink3);line-height:1.5">Scores no-show risk for every scheduled meeting. Targeted interventions fire before slots are lost.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ARROW 1 -->
+            <div style="display:flex;align-items:center;justify-content:center;padding-top:52px">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink3)" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+            </div>
+
+            <!-- STAGE 2: DURING -->
+            <div>
+              <div style="font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#B07A1A;padding-bottom:8px;margin-bottom:10px;border-bottom:2px solid #C49A3C">② During · Active Deals &amp; Meetings</div>
+              <div style="display:flex;flex-direction:column;gap:7px">
+                <!-- Row 1 -->
+                <div style="display:grid;grid-template-columns:1fr 20px 1fr;align-items:center;gap:0">
+                  <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid #C49A3C;padding:10px 12px">
+                    <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">AI Transcription &amp; Notes</div>
+                    <div style="font-size:10px;color:var(--ink3);line-height:1.5">Auto-transcribes meetings and extracts key data. HubSpot fields populate without manual entry.</div>
+                  </div>
+                  <div style="display:flex;align-items:center;justify-content:center">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(196,154,60,0.5)" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                  </div>
+                  <div style="background:rgba(196,154,60,0.04);border:1px solid rgba(196,154,60,0.2);border-left:3px solid rgba(196,154,60,0.4);padding:10px 12px">
+                    <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">Deal &amp; Meeting Summaries</div>
+                    <div style="font-size:10px;color:var(--ink3);line-height:1.5">AI-generated summaries and action items pinned directly in HubSpot.</div>
+                  </div>
+                </div>
+                <!-- Row 2 -->
+                <div style="display:grid;grid-template-columns:1fr 20px 1fr;align-items:center;gap:0">
+                  <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid #C49A3C;padding:10px 12px">
+                    <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">Quality Assurance Agent</div>
+                    <div style="font-size:10px;color:var(--ink3);line-height:1.5">Scores every call against scripts and compliance checklists. Flags coaching opportunities for managers.</div>
+                  </div>
+                  <div style="display:flex;align-items:center;justify-content:center">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(196,154,60,0.5)" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                  </div>
+                  <div style="background:rgba(196,154,60,0.04);border:1px solid rgba(196,154,60,0.2);border-left:3px solid rgba(196,154,60,0.4);padding:10px 12px">
+                    <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">DAR Report Automation</div>
+                    <div style="font-size:10px;color:var(--ink3);line-height:1.5">Dealer analysis reports auto-generated from transcripts. Saves ~30 minutes per meeting.</div>
+                  </div>
+                </div>
+                <!-- Row 3 -->
+                <div style="display:grid;grid-template-columns:1fr 20px 1fr;align-items:center;gap:0">
+                  <div style="background:var(--white);border:1px solid var(--border);border-left:3px solid #C49A3C;padding:10px 12px">
+                    <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">FAQ Discovery</div>
+                    <div style="font-size:10px;color:var(--ink3);line-height:1.5">Extracts and consolidates common advisor questions across all calls into a structured knowledge base.</div>
+                  </div>
+                  <div style="display:flex;align-items:center;justify-content:center">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(196,154,60,0.5)" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+                  </div>
+                  <div style="background:rgba(196,154,60,0.04);border:1px solid rgba(196,154,60,0.2);border-left:3px solid rgba(196,154,60,0.4);padding:10px 12px">
+                    <div style="font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px">Coaching Agent</div>
+                    <div style="font-size:10px;color:var(--ink3);line-height:1.5">Delivers personalized rep coaching using patterns from across the call library.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ARROW 2 -->
+            <div style="display:flex;align-items:center;justify-content:center;padding-top:52px">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--ink3)" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+            </div>
+
+            <!-- STAGE 3: AFTER -->
+            <div>
+              <div style="font-size:8px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#8B3A6B;padding-bottom:8px;margin-bottom:10px;border-bottom:2px solid #A04878">③ After · Post Deal</div>
+              <div style="display:flex;flex-direction:column;gap:7px">
+                <div style="background:rgba(160,72,120,0.03);border:1px solid rgba(160,72,120,0.2);border-left:3px solid #A04878;padding:10px 12px">
+                  <div style="font-size:11px;font-weight:700;color:#8B3A6B;margin-bottom:3px">Deal Closure Scoring</div>
+                  <div style="font-size:10px;color:var(--ink3);line-height:1.5">Predicts close probability and flags at-risk deals in real time. Surfaces the right next action for every active deal.</div>
+                </div>
+                <div style="background:rgba(160,72,120,0.03);border:1px solid rgba(160,72,120,0.2);border-left:3px solid #A04878;padding:10px 12px">
+                  <div style="font-size:11px;font-weight:700;color:#8B3A6B;margin-bottom:3px">Deal Loss Analysis &amp; Re-engagement</div>
+                  <div style="font-size:10px;color:var(--ink3);line-height:1.5">Classifies loss reasons and generates personalized win-back outreach timed to the right moment.</div>
+                </div>
+                <div style="background:rgba(26,133,119,0.04);border:1px solid rgba(26,133,119,0.15);padding:8px 12px;font-size:10px;color:var(--teal);line-height:1.55">
+                  ↻ <strong>Learning loop:</strong> Deal outcomes feed back into upstream scoring models, improving accuracy over time.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM ROW: Investment + Marketing (side by side) -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)">
+
+      <!-- ZONE C: AI SECURITY SCREENING -->
+      <div style="background:var(--white);overflow:hidden">
+        <div style="background:linear-gradient(135deg,#2A1A4A 0%,#391F63 100%);padding:28px 26px;display:flex;align-items:center;gap:10px">
+          <div style="width:38px;height:38px;border-radius:3px;background:rgba(107,63,160,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A07FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <div style="font-size:11px;font-weight:700;color:#fff;letter-spacing:0.04em">AI Security Screening &amp; Filtering</div>
+            <div style="font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px">Investment · Analyst capacity redirected to higher-value research</div>
+          </div>
+          <span style="margin-left:auto;font-size:9px;font-weight:700;background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.4);padding:3px 9px;border:1px solid rgba(255,255,255,0.15);letter-spacing:0.07em;text-transform:uppercase;flex-shrink:0">Not Started</span>
+        </div>
+        <div style="padding:28px 26px">
+          <div style="border:1px solid rgba(107,63,160,0.18);border-left:3px solid #6B3FA0;padding:14px 16px;background:rgba(107,63,160,0.02)">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <span style="font-size:13px;font-weight:700;color:var(--ink)">AI Security Screening &amp; Filtering</span>
+            </div>
+            <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-bottom:10px;padding-left:21px">Automates policy-level screening against the investment mandate. Genuine exceptions surface to analysts. Routine checks clear without human involvement.</div>
+            <div style="display:flex;gap:6px;padding-left:21px">
+              <span style="font-size:9.5px;background:rgba(107,63,160,0.08);color:#6B3FA0;padding:2px 8px;border:1px solid rgba(107,63,160,0.15)">↑ Securities screened per analyst hour</span>
+              <span style="font-size:9.5px;background:rgba(107,63,160,0.08);color:#6B3FA0;padding:2px 8px;border:1px solid rgba(107,63,160,0.15)">↓ Routine review time</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZONE D: MARKETING -->
+      <div style="background:var(--white);overflow:hidden">
+        <div style="background:linear-gradient(135deg,#3D0D2A 0%,#56153B 100%);padding:28px 26px;display:flex;align-items:center;gap:10px">
+          <div style="width:38px;height:38px;border-radius:3px;background:rgba(176,50,122,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D87AB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <div>
+            <div style="font-size:11px;font-weight:700;color:#fff;letter-spacing:0.04em">Advisor-Specific Ad Campaign Generator</div>
+            <div style="font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px">Marketing · Advisor-level personalization at scale</div>
+          </div>
+          <span style="margin-left:auto;font-size:9px;font-weight:700;background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.4);padding:3px 9px;border:1px solid rgba(255,255,255,0.15);letter-spacing:0.07em;text-transform:uppercase;flex-shrink:0">Not Started</span>
+        </div>
+        <div style="padding:28px 26px">
+          <div style="border:1px solid rgba(176,50,122,0.18);border-left:3px solid #B0327A;padding:14px 16px;background:rgba(176,50,122,0.02)">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#B0327A" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              <span style="font-size:13px;font-weight:700;color:var(--ink)">Advisor-Specific Ad Campaign Generator</span>
+            </div>
+            <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-bottom:10px;padding-left:21px">Generates personalized digital campaigns for each advisor based on their practice, profile, and target clients. What takes marketing days to produce now takes minutes. Coverage scales across the full advisor book without adding headcount.</div>
+            <div style="display:flex;gap:6px;padding-left:21px">
+              <span style="font-size:9.5px;background:rgba(176,50,122,0.07);color:#B0327A;padding:2px 8px;border:1px solid rgba(176,50,122,0.15)">↑ Campaigns per week</span>
+              <span style="font-size:9.5px;background:rgba(176,50,122,0.07);color:#B0327A;padding:2px 8px;border:1px solid rgba(176,50,122,0.15)">↓ Cost per campaign</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div><!-- end zone map -->
+
+</div>
+</div>
+
+
+
+
+<!-- ══════════════════ PAGE 3. PHASE 2 USE CASES ══════════════════ -->
+<div id="p3" class="section-mid">
+<div class="section">
+
+  <div class="eyebrow">Phase 2 · Design &amp; Specification</div>
+  <h2>4 Focus Areas. 15 Use Cases.</h2>
+  <p class="lead" style="margin-bottom:40px">Fifteen use cases across four areas. Each one has a defined problem, a clear owner, and measurable outcomes.</p>
+
+  <!-- ══ GROUP A: KYC AUTOMATION ══ -->
+  <div class="group-block">
+    <div class="group-head" style="min-height:64px;align-items:center;background:linear-gradient(90deg,#1C2E4A 0%,#243550 100%)">
+      <div class="gh-icon" style="background:rgba(196,154,60,0.15)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1" fill="var(--gold)" stroke="none"/></svg>
+      </div>
+      <div>
+        <div class="gh-title" style="color:#fff">KYC Automation &amp; Suitability</div>
+        <div class="gh-sub" style="color:rgba(255,255,255,0.45)">Operations and Compliance · End-to-end onboarding</div>
+      </div>
+      <div style="margin-left:auto"><span style="font-size:10px;font-weight:700;background:rgba(196,154,60,0.2);color:var(--gold);padding:4px 12px;border:1px solid rgba(196,154,60,0.3);letter-spacing:0.06em;text-transform:uppercase">Highest Value</span></div>
+    </div>
+    <div class="group-body">
+      <table class="uc-table">
+        <thead><tr>
+          <th style="width:22%">Use Case</th><th style="width:44%">Why It Matters</th><th style="width:34%">Impact</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td>
+              <div style="font-weight:600;color:var(--ink);margin-bottom:3px">KYC Account Opening Automation</div>
+              <div style="display:flex;align-items:center;gap:6px;margin-top:2px"><span class="fn fn-ops">Ops</span><span style="font-size:10.5px;color:var(--ink3)">via Persona</span></div>
+            </td>
+            <td>Optimize opens <strong>9,000 accounts per year</strong>, each requiring manual identity verification, document collection, and sanctions screening in sequence. Automating this frees up an estimated <strong>60 to 75% of the compliance team's processing time</strong> for work that genuinely requires judgment.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Account opening drops from days to hours</strong> for standard accounts <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Avg. processing time per account</span></li><li><span class="impact-dot"></span>Verification, document checks, and sanctions screening <strong>run in parallel</strong>, not in sequence <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: % of accounts auto-approved</span></li><li><span class="impact-dot"></span>Compliance staff <strong>review exceptions only</strong>, not every file <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Manual review rate</span></li></ul></td>
+          </tr>
+          <tr>
+            <td>
+              <div style="font-weight:600;color:var(--ink);margin-bottom:3px">Suitability Intake</div>
+              <span class="fn fn-comp">Compliance</span>
+            </td>
+            <td>HubSpot <strong>auto-generates 75% of the suitability note</strong> from KYC data. The PM adds 1 to 2 lines from the review call, but that behavioral read is never captured structurally. Compliance then manually cross-checks every portfolio assignment against the suitability matrix, with no first-pass assist for <strong>non-standard assignments</strong> or edge cases.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Call summary auto-populates</strong> HubSpot suitability fields immediately after the review <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Fields populated per note</span></li><li><span class="impact-dot"></span>AI <strong>checks portfolio selection against the matrix</strong> and flags non-standard assignments before compliance review <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Non-standard flag rate</span></li><li><span class="impact-dot"></span>PM receives a <strong>draft compliance note</strong> for sign-off, compliance sees a clean, structured submission <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Compliance review time per note</span></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ══ GROUP B: SALES PIPELINE ══ -->
+  <div class="group-block">
+    <div class="group-head" style="min-height:64px;align-items:center;background:linear-gradient(90deg,#0D3B33 0%,#134D43 100%)">
+      <div class="gh-icon" style="background:rgba(26,133,119,0.2)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div>
+        <div class="gh-title" style="color:#fff">AI-Powered Sales Pipeline</div>
+        <div class="gh-sub" style="color:rgba(255,255,255,0.45)">Business Development and Corporate Development · Ten use cases across the full advisor acquisition lifecycle</div>
+      </div>
+    </div>
+    <div class="group-body">
+
+      <!-- STAGE: BEFORE -->
+      <div class="stage-toggle" onclick="toggleStage(this)" data-collapsed="true" style="padding:12px 20px;background:rgba(26,133,119,0.05);border-bottom:1px solid rgba(26,133,119,0.1);">
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:6px;height:6px;border-radius:50%;background:var(--teal)"></div>
+          <span style="font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--teal)">&#9312; Before &middot; Lead Gen &amp; Enrichment</span>
+          <span style="font-size:9px;color:var(--teal);opacity:0.6">· 4 use cases</span>
+        </div>
+        <svg class="stage-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="stage-body">
+      <table class="uc-table">
+        <thead><tr>
+          <th style="width:20%">Use Case</th><th style="width:46%">Why It Matters</th><th style="width:34%">Impact</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Contact Validation &amp; Enrichment</div><span class="fn fn-bd">Bus Dev</span></td>
+            <td>Reps dial <strong>200+ numbers daily</strong> but reach an advisor only <strong>7 to 10% of the time</strong>, most CSA records go to receptionists, not direct lines. Every downstream model depends on this data being accurate.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Connect rate rises</strong> as direct lines replace office numbers <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Dial-to-connect rate</span></li><li><span class="impact-dot"></span>BDR team <strong>eliminates dead-dial time</strong> on stale and duplicate records <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Valid contact rate %</span></li><li><span class="impact-dot"></span><strong>All downstream models perform better</strong> on clean, validated inputs</li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Advisor Movement Monitoring</div><span class="fn fn-bd">Bus Dev</span></td>
+            <td>Optimize has <strong>no systematic way to track advisor movements</strong> between dealers. Discovery is word of mouth only, creating windows for competitors to act first when advisors leave, including <strong>mass departures from a single dealer</strong>.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>CSA registration changes trigger outreach alerts <strong>within hours of filing</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Signal-to-outreach time</span></li><li><span class="impact-dot"></span>Transitioning advisors contacted <strong>before settling at a new dealer</strong></li><li><span class="impact-dot"></span>Coordinated outreach fires automatically when <strong>multiple advisors leave the same firm</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Advisor transition conversion rate</span></li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Predictive Lead Scoring</div><span class="fn fn-bd">Bus Dev</span></td>
+            <td>The team closes roughly <strong>7% of leads</strong> with <strong>no shared scoring model</strong>. High-value and low-probability leads get equal attention because prioritization is left to individual rep judgment.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every rep works from a <strong>prioritized list ranked by conversion probability and AUM</strong></li><li><span class="impact-dot"></span>High-value leads get contacted sooner and more consistently <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Close rate by score tier</span></li><li><span class="impact-dot"></span>Model accuracy validated and improved as outcomes are tracked <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Forecast accuracy %</span></li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">No-Show Prevention</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>No-shows persist <strong>despite same-day confirmations</strong>. Every meeting gets <strong>the same reminder regardless of risk</strong>, because there is no model to identify which slots are actually in jeopardy.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>High-risk meetings identified <strong>48 to 72 hours in advance</strong></li><li><span class="impact-dot"></span><strong>Targeted outreach</strong> replaces generic reminders for at-risk slots <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: No-show rate %</span></li><li><span class="impact-dot"></span>No-show patterns become <strong>measurable for the first time</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Recovered meetings per month</span></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+
+      </div><!-- /stage-body before -->
+
+      <!-- STAGE: DURING -->
+      <div class="stage-toggle" onclick="toggleStage(this)" data-collapsed="true" style="padding:12px 20px;background:rgba(196,154,60,0.05);border-top:1px solid rgba(196,154,60,0.1);border-bottom:1px solid rgba(196,154,60,0.1);">
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:6px;height:6px;border-radius:50%;background:var(--gold)"></div>
+          <span style="font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#9A7020">&#9313; During &middot; Active Deals &amp; Meetings</span>
+          <span style="font-size:9px;color:#9A7020;opacity:0.6">· 6 use cases</span>
+        </div>
+        <svg class="stage-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9A7020" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="stage-body">
+      <table class="uc-table">
+        <thead><tr>
+          <th style="width:20%">Use Case</th><th style="width:46%">Why It Matters</th><th style="width:34%">Impact</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">AI Transcription &amp; Notes</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Reps take notes while selling during intro meetings. HubSpot fields get filled from memory after the call, producing <strong>incomplete, inconsistent CRM records</strong> across the team.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Reps take <strong>zero notes during meetings</strong>, attention on the conversation</li><li><span class="impact-dot"></span>Key HubSpot fields <strong>populate automatically</strong> after every call <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: CRM data completeness %</span></li><li><span class="impact-dot"></span>Action items captured and assigned without rep follow-up</li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Deal &amp; Meeting Summaries</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Meeting context lives in <strong>one rep's head</strong>. <strong>Handoffs lose continuity</strong> and managers have no deal visibility without asking directly.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every deal has a <strong>structured summary in HubSpot within minutes</strong> of the call ending</li><li><span class="impact-dot"></span>Reps hand off to colleagues <strong>without losing context</strong></li><li><span class="impact-dot"></span>Managers see deal conversations without asking reps for status updates <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Manager visibility score</span></li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Quality Assurance Scoring Agent</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Managers cannot review calls at volume across <strong>three distinct meeting types</strong>. Quality gaps surface <strong>only after something goes wrong</strong>.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every call <strong>scored against scripts and compliance checklists</strong> automatically <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Avg. adherence score by meeting type</span></li><li><span class="impact-dot"></span>Deviations surfaced to managers <strong>within hours, not weeks</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Compliance deviation rate</span></li><li><span class="impact-dot"></span>Coaching grounded in <strong>individual rep performance data</strong>, not impressions</li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">DAR Report Automation</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Reps spend <strong>~30 minutes per meeting</strong> manually entering data to generate the dealer analysis report. <strong>No subsequent steps can advance</strong> until it's complete.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>30 minutes of post-meeting admin eliminated</strong> per call <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: DAR generation time</span></li><li><span class="impact-dot"></span>Reports generated from transcripts in <strong>under 2 minutes</strong></li><li><span class="impact-dot"></span>Data accuracy improves as <strong>manual entry is removed</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Data entry error rate</span></li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">FAQ Discovery</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>The same objections appear <strong>across hundreds of calls monthly</strong>. Senior reps know the answers. <strong>New reps figure it out on their own</strong>, nothing is captured systematically.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Common advisor objections <strong>catalogued across all calls</strong></li><li><span class="impact-dot"></span>Patterns visible to the <strong>whole team</strong>, not just experienced reps</li><li><span class="impact-dot"></span>Training material updates from <strong>live call data continuously</strong></li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Coaching Agent</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Coaching is <strong>manager-dependent and inconsistent</strong>. Some reps get regular feedback; others go <strong>weeks without any</strong> as the team grows.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every advisor gets <strong>feedback tied to their own call patterns</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Coaching sessions per rep per month</span></li><li><span class="impact-dot"></span>New reps reach productivity faster with <strong>structured, data-driven guidance</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Time-to-productivity for new reps</span></li><li><span class="impact-dot"></span>Common objections handled more <strong>consistently across the team</strong></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+
+      </div><!-- /stage-body during -->
+
+      <!-- STAGE: AFTER -->
+      <div class="stage-toggle" onclick="toggleStage(this)" data-collapsed="true" style="padding:12px 20px;background:rgba(160,72,120,0.04);border-top:1px solid rgba(160,72,120,0.1);border-bottom:1px solid rgba(160,72,120,0.1);">
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:6px;height:6px;border-radius:50%;background:#A04878"></div>
+          <span style="font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#8B3A6B">&#9314; After &middot; Post Deal</span>
+          <span style="font-size:9px;color:#8B3A6B;opacity:0.6">· 2 use cases</span>
+        </div>
+        <svg class="stage-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8B3A6B" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+      <div class="stage-body">
+      <table class="uc-table">
+        <thead><tr>
+          <th style="width:20%">Use Case</th><th style="width:46%">Why It Matters</th><th style="width:34%">Impact</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Deal Closure Scoring</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Reps manage their pipeline <strong>by intuition</strong>. <strong>Stalled deals go unnoticed</strong> until the close window has passed.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every active deal carries a <strong>health score and a recommended next action</strong></li><li><span class="impact-dot"></span>Stalling deals flagged <strong>while there is still time to act</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: At-risk deal recovery rate</span></li><li><span class="impact-dot"></span>Pipeline forecasts run on <strong>model-weighted probabilities</strong>, not rep estimates <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Forecast accuracy %</span></li></ul></td>
+          </tr>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Deal Loss Analysis &amp; Re-engagement</div><span class="fn fn-cd">Corp Dev</span></td>
+            <td>Lost deal notes range from two words to a paragraph with <strong>no standard format</strong>. <strong>Re-engagement is a calendar rule</strong>, not tied to why the deal was actually lost.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Loss reasons <strong>extracted and categorized</strong> from freeform notes automatically <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Loss reason classification accuracy</span></li><li><span class="impact-dot"></span>Re-engagement timed to when the <strong>original objection is most reversible</strong></li><li><span class="impact-dot"></span>Win-back rate tracked by loss type <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Win-back conversion rate by loss category</span></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+
+      </div><!-- /stage-body after -->
+    </div>
+  </div>
+
+  <!-- ══ GROUP C: AI SECURITY SCREENING ══ -->
+  <div class="group-block">
+    <div class="group-head" style="min-height:64px;align-items:center;background:linear-gradient(90deg,#2A1A4A 0%,#391F63 100%)">
+      <div class="gh-icon" style="background:rgba(107,63,160,0.2)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A07FD0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div>
+        <div class="gh-title" style="color:#fff">AI Security Screening &amp; Filtering</div>
+        <div class="gh-sub" style="color:rgba(255,255,255,0.45)">Investment · Analyst capacity redirected to higher-value research</div>
+      </div>
+      <span style="margin-left:auto;font-size:9px;font-weight:700;background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.4);padding:3px 10px;border:1px solid rgba(255,255,255,0.15);letter-spacing:0.07em;text-transform:uppercase;flex-shrink:0">Not Started</span>
+    </div>
+    <div class="group-body">
+      <table class="uc-table">
+        <thead><tr>
+          <th style="width:22%">Use Case</th><th style="width:44%">Why It Matters</th><th style="width:34%">Impact</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">AI Security Screening &amp; Filtering</div><span class="fn fn-inv">Investment</span></td>
+            <td>The investment committee screens a <strong>large universe of potential investments</strong> against defined criteria. Filtering and ranking is largely done without AI today. Philip confirmed the use case is both <strong>relevant and feasible for enhancement</strong>.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Investment universe screened against <strong>defined criteria without analyst involvement</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Securities screened per analyst hour</span></li><li><span class="impact-dot"></span>Analysts spend time on <strong>securities that passed the screen</strong>, not running it</li><li><span class="impact-dot"></span>Coverage increases as time shifts from <strong>filtering to analysis</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Coverage expansion %</span></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ══ GROUP D: MARKETING ══ -->
+  <div class="group-block">
+    <div class="group-head" style="min-height:64px;align-items:center;background:linear-gradient(90deg,#3D0D2A 0%,#56153B 100%)">
+      <div class="gh-icon" style="background:rgba(176,50,122,0.2)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D87AB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <div>
+        <div class="gh-title" style="color:#fff">Advisor-Specific Ad Campaign Generator</div>
+        <div class="gh-sub" style="color:rgba(255,255,255,0.45)">Marketing · Advisor-level personalization at scale</div>
+      </div>
+      <span style="margin-left:auto;font-size:9px;font-weight:700;background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.4);padding:3px 10px;border:1px solid rgba(255,255,255,0.15);letter-spacing:0.07em;text-transform:uppercase;flex-shrink:0">Not Started</span>
+    </div>
+    <div class="group-body">
+      <table class="uc-table">
+        <thead><tr>
+          <th style="width:22%">Use Case</th><th style="width:44%">Why It Matters</th><th style="width:34%">Impact</th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Advisor-Specific Ad Campaign Generator</div><span class="fn fn-mkt">Marketing</span></td>
+            <td>The marketing team <strong>can't personalize campaigns for every advisor manually</strong>. Generic segments perform <strong>significantly below advisor-specific targeting</strong>.</td>
+            <td><ul class="impact-list"><li><span class="impact-dot"></span>Each advisor gets a <strong>campaign built around their name, brand, and audience</strong></li><li><span class="impact-dot"></span>Campaign setup time drops <strong>from days to minutes</strong> per advisor <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Campaign setup time per advisor</span></li><li><span class="impact-dot"></span>Marketing scales to the <strong>full advisor book</strong> without adding headcount <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Campaigns deployed per month</span></li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+</div>
+
+
+<!-- ══════════════════ PAGE 4. WHAT'S NEXT ══════════════════ -->
+<div id="p4" class="section-dark">
+<div class="gov-inner">
+
+  <div class="eyebrow">Status as of March 2026</div>
+  <h1>Where We Stand<br><em style="color:var(--gold)">And What Comes Next</em></h1>
+  <p class="lead" style="margin-bottom:48px">Ten use cases are complete. Six are in active development. All specifications are on track to be finished by end of April. Three decisions determine what gets built next.</p>
+
+  <!-- STATUS GRID -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.08);margin-bottom:1px">
+
+    <!-- COMPLETED -->
+    <div style="background:rgba(255,255,255,0.04);padding:36px 32px">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px">
+        <div style="width:8px;height:8px;border-radius:50%;background:#4CAF7D;flex-shrink:0"></div>
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:#4CAF7D">Completed</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Deal Loss Analysis &amp; Re-engagement</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.35);flex-shrink:0">Mar 6</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Unlicensed Advisory Email Screening</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.35);flex-shrink:0">Feb 20</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Suitability Note Review</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.35);flex-shrink:0">Feb 13</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Meeting Summary Notes</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.35);flex-shrink:0">Feb 13</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">FAQ Discovery · Coaching Insights · Performance Mgmt</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.35);flex-shrink:0">Jan</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px"><span><strong style="color:#fff">Call-Level Breakdown · Script Mgmt · SSO · EC2 · 3 others</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.35);flex-shrink:0">Dec 2025</span></div>
+      </div>
+    </div>
+
+    <!-- IN PROGRESS -->
+    <div style="background:rgba(255,255,255,0.04);padding:36px 32px">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px">
+        <div style="width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0"></div>
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;color:var(--gold)">In Progress</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Contact Info Validation &amp; Enrichment</strong></span><span style="font-size:10.5px;color:var(--gold);flex-shrink:0">Mar 20</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Suitability Intake</strong></span><span style="font-size:10.5px;color:var(--gold);flex-shrink:0">Mar 27</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Predictive Lead Scoring</strong></span><span style="font-size:10.5px;color:var(--gold);flex-shrink:0">Mar 27</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">Advisor Movement Monitoring</strong></span><span style="font-size:10.5px;color:var(--gold);flex-shrink:0">Apr 10</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,0.06)"><span><strong style="color:#fff">No-Show Prediction &amp; Prevention</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.3);flex-shrink:0">TBD</span></div>
+        <div style="font-size:12.5px;color:rgba(255,255,255,0.7);display:flex;justify-content:space-between;align-items:baseline;gap:12px"><span><strong style="color:#fff">KYC Account Opening</strong></span><span style="font-size:10.5px;color:rgba(255,255,255,0.3);font-style:italic;flex-shrink:0">Pending Persona decision</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr style="border-color:rgba(255,255,255,0.08);margin:48px 0 40px">
+
+  <!-- THREE DECISIONS -->
+  <h2 style="margin-bottom:6px;color:#fff">Three Decisions to Make</h2>
+  <p style="color:rgba(255,255,255,0.4);font-size:13px;margin-bottom:28px">Specifications wrap by end of April. These three calls determine what gets built next.</p>
+
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.08)">
+
+    <div style="background:rgba(255,255,255,0.04);padding:32px 28px">
+      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px">Decision 1</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Any use cases you want prioritized first?</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Inscend is already sequencing toward the highest-value use cases, KYC automation and the contact data foundation rank highest on value and readiness. As we move into the build phase, we want to confirm this aligns with your priorities or whether any specific use cases should be accelerated.</p>
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">For Matt's input</div>
+        <div style="font-size:12px;color:var(--gold);line-height:1.6">Are there use cases you want live sooner, whether for revenue impact, operational urgency, or a specific function's needs?</div>
+      </div>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.04);padding:32px 28px;border-left:1px solid rgba(255,255,255,0.06);border-right:1px solid rgba(255,255,255,0.06)">
+      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px">Decision 2</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Activate the AI Lead role</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Optimize already has an AI Lead. He needs to be formally empowered to own the build roadmap, coordinate across functions, and chair a Steering Committee before the first system goes live.</p>
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">Our recommendation</div>
+        <div style="font-size:12px;color:var(--teal);line-height:1.6">Form the Steering Committee now, Matt, COO, CCO, and two function heads. Monthly cadence, starting Q2.</div>
+      </div>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.04);padding:32px 28px">
+      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:12px">Decision 3</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Is governance in place before launch?</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Governance needs to exist before any system goes live. Designing it afterward is how gaps get created.</p>
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">Our recommendation</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.45);line-height:1.6">Covers risk tiers, registry, KPI thresholds, and a training plan. Can run alongside early build work.</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</div>
+
+<footer>
+  <p>Optimize Wealth Management · AI Initiative · Progress Update · March 2026</p>
+  <p>Prepared by Inscend AI Ltd. · Confidential</p>
+</footer>
+
+<script>
+function toggleStage(header) {
+  const body = header.nextElementSibling;
+  const chevron = header.querySelector('.stage-chevron');
+  const collapsed = body.classList.toggle('collapsed');
+  chevron.style.transform = collapsed ? 'rotate(-90deg)' : 'rotate(0deg)';
+}
+// Initialize all pre-collapsed toggles
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('[data-collapsed="true"]').forEach(function(header) {
+    const body = header.nextElementSibling;
+    const chevron = header.querySelector('.stage-chevron');
+    if (body) body.classList.add('collapsed');
+    if (chevron) chevron.style.transform = 'rotate(-90deg)';
+  });
+});
+
+const navLinks = document.querySelectorAll('.nav-links a');
+const targets = ['p1','p2','p3','p4'].map(id => document.getElementById(id));
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      navLinks.forEach(a => a.classList.remove('active'));
+      const a = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if(a) a.classList.add('active');
+    }
+  });
+},{threshold:0.2});
+targets.forEach(t => t && io.observe(t));
+</script>
+</body>
+</html>
