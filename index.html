@@ -127,7 +127,7 @@ hr{border:none;border-top:1px solid var(--border);margin:72px 0}
 .uc-table{width:100%;border-collapse:collapse}
 .uc-table th{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.09em;color:var(--ink3);padding:14px 20px;text-align:left;white-space:nowrap;background:rgba(27,36,56,0.03)}
 .uc-table td{padding:26px 24px;border-bottom:1px solid var(--border2);font-size:13px;color:var(--ink2);vertical-align:top;line-height:1.7;text-align:left}
-.uc-table td:last-child{padding:20px 24px}
+.uc-table td:last-child{padding:20px 24px}.uc-solution{font-size:12px;color:var(--ink2);line-height:1.6}
 .impact-list{list-style:none;display:flex;flex-direction:column;gap:7px;margin:0;padding:0;text-align:left;width:100%}
 .impact-list li{font-size:12px;color:var(--ink2);line-height:1.55;text-align:left;padding-left:13px;position:relative}
 .impact-list li::before{content:'';position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:var(--teal)}
@@ -308,7 +308,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
   <!-- STATS -->
   <div class="stat-row fu d2">
     <div class="stat-box"><div class="stat-n gold">42</div><div class="stat-l">Opportunities Identified</div></div>
-    <div class="stat-box"><div class="stat-n">$700K+</div><div class="stat-l">Est. Annual Value (CAD)</div></div>
+    <div class="stat-box"><div class="stat-n">$700K+</div><div class="stat-l">Est. Labour Savings (CAD)</div></div>
     <div class="stat-box"><div class="stat-n">15</div><div class="stat-l">Use Cases in Development</div></div>
     <div class="stat-box"><div class="stat-n">5</div><div class="stat-l">Business Functions Covered</div></div>
   </div>
@@ -548,7 +548,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#6B3FA0" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
               <span style="font-size:13px;font-weight:700;color:var(--ink)">AI Security Screening &amp; Filtering</span>
             </div>
-            <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-bottom:10px;padding-left:21px">Automates policy-level screening against the investment mandate. Genuine exceptions surface to analysts. Routine checks clear without human involvement.</div>
+            <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-bottom:10px;padding-left:21px">Automates policy-level screening against the investment mandate. Genuine exceptions surface to analysts. Routine checks clear without requiring employee oversight.</div>
             <div style="display:flex;gap:6px;padding-left:21px">
               <span style="font-size:9.5px;background:rgba(107,63,160,0.08);color:#6B3FA0;padding:2px 8px;border:1px solid rgba(107,63,160,0.15)">↑ Securities screened per analyst hour</span>
               <span style="font-size:9.5px;background:rgba(107,63,160,0.08);color:#6B3FA0;padding:2px 8px;border:1px solid rgba(107,63,160,0.15)">↓ Routine review time</span>
@@ -575,7 +575,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#B0327A" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
               <span style="font-size:13px;font-weight:700;color:var(--ink)">Advisor-Specific Ad Campaign Generator</span>
             </div>
-            <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-bottom:10px;padding-left:21px">Generates personalized digital campaigns for each advisor based on their practice, profile, and target clients. What takes marketing days to produce now takes minutes. Coverage scales across the full advisor book without adding headcount.</div>
+            <div style="font-size:12px;color:var(--ink3);line-height:1.6;margin-bottom:10px;padding-left:21px">Generates personalized digital campaigns for each advisor based on their practice, profile, and target clients. Reduces employee input on campaign production, freeing capacity to scale across the full advisor book without additional headcount.</div>
             <div style="display:flex;gap:6px;padding-left:21px">
               <span style="font-size:9.5px;background:rgba(176,50,122,0.07);color:#B0327A;padding:2px 8px;border:1px solid rgba(176,50,122,0.15)">↑ Campaigns per week</span>
               <span style="font-size:9.5px;background:rgba(176,50,122,0.07);color:#B0327A;padding:2px 8px;border:1px solid rgba(176,50,122,0.15)">↓ Cost per campaign</span>
@@ -617,7 +617,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
     <div class="group-body">
       <table class="uc-table">
         <thead><tr>
-          <th style="width:22%">Use Case</th><th style="width:44%">Why It Matters</th><th style="width:34%">Impact</th>
+          <th style="width:18%">Use Case</th><th style="width:28%">Why It Matters</th><th style="width:26%">AI Solution</th><th style="width:28%">Impact</th>
         </tr></thead>
         <tbody>
           <tr>
@@ -626,7 +626,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
               <div style="display:flex;align-items:center;gap:6px;margin-top:2px"><span class="fn fn-ops">Ops</span><span style="font-size:10.5px;color:var(--ink3)">via Persona</span></div>
             </td>
             <td>Optimize opens <strong>9,000 accounts per year</strong>, each requiring manual identity verification, document collection, and sanctions screening in sequence. Automating this frees up an estimated <strong>60 to 75% of the compliance team's processing time</strong> for work that genuinely requires judgment.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Account opening drops from days to hours</strong> for standard accounts <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Avg. processing time per account</span></li><li><span class="impact-dot"></span>Verification, document checks, and sanctions screening <strong>run in parallel</strong>, not in sequence <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: % of accounts auto-approved</span></li><li><span class="impact-dot"></span>Compliance staff <strong>review exceptions only</strong>, not every file <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Manual review rate</span></li></ul></td>
+            <td class="uc-solution">Automates identity verification, document extraction, and sanctions screening in parallel via Persona and ComplyAdvantage. Routes only exceptions to compliance staff.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EBF0FB;color:#2D5FA6;border:1px solid #2D5FA622;white-space:nowrap">⇄ Flexibility</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Account opening drops from days to hours</strong> for standard accounts <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Avg. processing time per account</span></li><li><span class="impact-dot"></span>Verification, document checks, and sanctions screening <strong>run in parallel</strong>, not in sequence <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: % of accounts auto-approved</span></li><li><span class="impact-dot"></span>Compliance staff <strong>review exceptions only</strong>, not every file <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Manual review rate</span></li></ul></td>
           </tr>
           <tr>
             <td>
@@ -634,7 +634,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
               <span class="fn fn-comp">Compliance</span>
             </td>
             <td>HubSpot <strong>auto-generates 75% of the suitability note</strong> from KYC data. The PM adds 1 to 2 lines from the review call, but that behavioral read is never captured structurally. Compliance then manually cross-checks every portfolio assignment against the suitability matrix, with no first-pass assist for <strong>non-standard assignments</strong> or edge cases.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Call summary auto-populates</strong> HubSpot suitability fields immediately after the review <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Fields populated per note</span></li><li><span class="impact-dot"></span>AI <strong>checks portfolio selection against the matrix</strong> and flags non-standard assignments before compliance review <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Non-standard flag rate</span></li><li><span class="impact-dot"></span>PM receives a <strong>draft compliance note</strong> for sign-off, compliance sees a clean, structured submission <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Compliance review time per note</span></li></ul></td>
+            <td class="uc-solution">Transcribes the PM review call and auto-populates HubSpot suitability fields. Cross-checks the portfolio selection against the matrix and routes a draft compliance note to the PM for sign-off.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Call summary auto-populates</strong> HubSpot suitability fields immediately after the review <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Fields populated per note</span></li><li><span class="impact-dot"></span>AI <strong>checks portfolio selection against the matrix</strong> and flags non-standard assignments before compliance review <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Non-standard flag rate</span></li><li><span class="impact-dot"></span>PM receives a <strong>draft compliance note</strong> for sign-off, compliance sees a clean, structured submission <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Compliance review time per note</span></li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -666,28 +666,28 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
       <div class="stage-body">
       <table class="uc-table">
         <thead><tr>
-          <th style="width:20%">Use Case</th><th style="width:46%">Why It Matters</th><th style="width:34%">Impact</th>
+          <th style="width:16%">Use Case</th><th style="width:28%">Why It Matters</th><th style="width:28%">AI Solution</th><th style="width:28%">Impact</th>
         </tr></thead>
         <tbody>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Contact Validation &amp; Enrichment</div><span class="fn fn-bd">Bus Dev</span></td>
             <td>Reps dial <strong>200+ numbers daily</strong> but reach an advisor only <strong>7 to 10% of the time</strong>, most CSA records go to receptionists, not direct lines. Every downstream model depends on this data being accurate.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Connect rate rises</strong> as direct lines replace office numbers <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Dial-to-connect rate</span></li><li><span class="impact-dot"></span>BDR team <strong>eliminates dead-dial time</strong> on stale and duplicate records <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Valid contact rate %</span></li><li><span class="impact-dot"></span><strong>All downstream models perform better</strong> on clean, validated inputs</li></ul></td>
+            <td class="uc-solution">Cross-references CSA data against multiple sources to validate phone numbers, identify direct lines, deduplicate records, and score contact quality before reps dial.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span><strong>Connect rate rises</strong> as direct lines replace office numbers <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Dial-to-connect rate</span></li><li><span class="impact-dot"></span>BDR team <strong>eliminates dead-dial time</strong> on stale and duplicate records <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Valid contact rate %</span></li><li><span class="impact-dot"></span><strong>All downstream models perform better</strong> on clean, validated inputs</li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Advisor Movement Monitoring</div><span class="fn fn-bd">Bus Dev</span></td>
             <td>Optimize has <strong>no systematic way to track advisor movements</strong> between dealers. Discovery is word of mouth only, creating windows for competitors to act first when advisors leave, including <strong>mass departures from a single dealer</strong>.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>CSA registration changes trigger outreach alerts <strong>within hours of filing</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Signal-to-outreach time</span></li><li><span class="impact-dot"></span>Transitioning advisors contacted <strong>before settling at a new dealer</strong></li><li><span class="impact-dot"></span>Coordinated outreach fires automatically when <strong>multiple advisors leave the same firm</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Advisor transition conversion rate</span></li></ul></td>
+            <td class="uc-solution">Monitors CSA registration changes, LinkedIn, and industry data continuously. Scores transition opportunities by AUM and urgency, and routes alerts to the relevant BDR.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EBF0FB;color:#2D5FA6;border:1px solid #2D5FA622;white-space:nowrap">⇄ Flexibility</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>CSA registration changes trigger outreach alerts <strong>within hours of filing</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Signal-to-outreach time</span></li><li><span class="impact-dot"></span>Transitioning advisors contacted <strong>before settling at a new dealer</strong></li><li><span class="impact-dot"></span>Coordinated outreach fires automatically when <strong>multiple advisors leave the same firm</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Advisor transition conversion rate</span></li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Predictive Lead Scoring</div><span class="fn fn-bd">Bus Dev</span></td>
             <td>The team closes roughly <strong>7% of leads</strong> with <strong>no shared scoring model</strong>. High-value and low-probability leads get equal attention because prioritization is left to individual rep judgment.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every rep works from a <strong>prioritized list ranked by conversion probability and AUM</strong></li><li><span class="impact-dot"></span>High-value leads get contacted sooner and more consistently <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Close rate by score tier</span></li><li><span class="impact-dot"></span>Model accuracy validated and improved as outcomes are tracked <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Forecast accuracy %</span></li></ul></td>
+            <td class="uc-solution">ML model trained on historical wins and losses generates a conversion probability score for every lead, ranked by AUM potential and deal stage timing.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Every rep works from a <strong>prioritized list ranked by conversion probability and AUM</strong></li><li><span class="impact-dot"></span>High-value leads get contacted sooner and more consistently <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Close rate by score tier</span></li><li><span class="impact-dot"></span>Model accuracy validated and improved as outcomes are tracked <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Forecast accuracy %</span></li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">No-Show Prevention</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>No-shows persist <strong>despite same-day confirmations</strong>. Every meeting gets <strong>the same reminder regardless of risk</strong>, because there is no model to identify which slots are actually in jeopardy.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>High-risk meetings identified <strong>48 to 72 hours in advance</strong></li><li><span class="impact-dot"></span><strong>Targeted outreach</strong> replaces generic reminders for at-risk slots <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: No-show rate %</span></li><li><span class="impact-dot"></span>No-show patterns become <strong>measurable for the first time</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Recovered meetings per month</span></li></ul></td>
+            <td class="uc-solution">Scores no-show risk for every scheduled meeting based on lead history and engagement patterns. Triggers targeted interventions — personal call or reschedule — for high-risk slots.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>High-risk meetings identified <strong>48 to 72 hours in advance</strong></li><li><span class="impact-dot"></span><strong>Targeted outreach</strong> replaces generic reminders for at-risk slots <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: No-show rate %</span></li><li><span class="impact-dot"></span>No-show patterns become <strong>measurable for the first time</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Recovered meetings per month</span></li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -706,38 +706,38 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
       <div class="stage-body">
       <table class="uc-table">
         <thead><tr>
-          <th style="width:20%">Use Case</th><th style="width:46%">Why It Matters</th><th style="width:34%">Impact</th>
+          <th style="width:16%">Use Case</th><th style="width:28%">Why It Matters</th><th style="width:28%">AI Solution</th><th style="width:28%">Impact</th>
         </tr></thead>
         <tbody>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">AI Transcription &amp; Notes</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Reps take notes while selling during intro meetings. HubSpot fields get filled from memory after the call, producing <strong>incomplete, inconsistent CRM records</strong> across the team.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Reps take <strong>zero notes during meetings</strong>, attention on the conversation</li><li><span class="impact-dot"></span>Key HubSpot fields <strong>populate automatically</strong> after every call <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: CRM data completeness %</span></li><li><span class="impact-dot"></span>Action items captured and assigned without rep follow-up</li></ul></td>
+            <td class="uc-solution">Auto-transcribes Zoom meetings, extracts structured data points, and populates HubSpot fields without manual entry. Summary sent to rep for a quick review before records are locked.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Reps take <strong>zero notes during meetings</strong>, attention on the conversation</li><li><span class="impact-dot"></span>Key HubSpot fields <strong>populate automatically</strong> after every call <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: CRM data completeness %</span></li><li><span class="impact-dot"></span>Structured summary sent to rep for a quick review and correction before HubSpot records are locked</li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Deal &amp; Meeting Summaries</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Meeting context lives in <strong>one rep's head</strong>. <strong>Handoffs lose continuity</strong> and managers have no deal visibility without asking directly.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every deal has a <strong>structured summary in HubSpot within minutes</strong> of the call ending</li><li><span class="impact-dot"></span>Reps hand off to colleagues <strong>without losing context</strong></li><li><span class="impact-dot"></span>Managers see deal conversations without asking reps for status updates <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Manager visibility score</span></li></ul></td>
+            <td class="uc-solution">Generates structured meeting summaries with action items from transcripts, pinned directly in HubSpot within minutes of call end.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Every deal has a <strong>structured summary in HubSpot within minutes</strong> of the call ending</li><li><span class="impact-dot"></span>Reps hand off to colleagues <strong>without losing context</strong></li><li><span class="impact-dot"></span>Managers see deal conversations without asking reps for status updates <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Manager visibility score</span></li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Quality Assurance Scoring Agent</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Managers cannot review calls at volume across <strong>three distinct meeting types</strong>. Quality gaps surface <strong>only after something goes wrong</strong>.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every call <strong>scored against scripts and compliance checklists</strong> automatically <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Avg. adherence score by meeting type</span></li><li><span class="impact-dot"></span>Deviations surfaced to managers <strong>within hours, not weeks</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Compliance deviation rate</span></li><li><span class="impact-dot"></span>Coaching grounded in <strong>individual rep performance data</strong>, not impressions</li></ul></td>
+            <td class="uc-solution">Scores every call against scripts and compliance checklists using NLP. Flags deviations and surfaces individual coaching opportunities to managers in near real-time.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Every call <strong>scored against scripts and compliance checklists</strong> automatically <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Avg. adherence score by meeting type</span></li><li><span class="impact-dot"></span>Deviations surfaced to managers <strong>within hours, not weeks</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Compliance deviation rate</span></li><li><span class="impact-dot"></span>Coaching grounded in <strong>individual rep performance data</strong>, not impressions</li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">DAR Report Automation</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Reps spend <strong>~30 minutes per meeting</strong> manually entering data to generate the dealer analysis report. <strong>No subsequent steps can advance</strong> until it's complete.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span><strong>30 minutes of post-meeting admin eliminated</strong> per call <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: DAR generation time</span></li><li><span class="impact-dot"></span>Reports generated from transcripts in <strong>under 2 minutes</strong></li><li><span class="impact-dot"></span>Data accuracy improves as <strong>manual entry is removed</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Data entry error rate</span></li></ul></td>
+            <td class="uc-solution">Extracts meeting data from the transcript and auto-generates the dealer analysis report. Rep reviews and approves before filing — minutes rather than 30.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span><strong>DAR report generated directly from the meeting transcript</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: DAR generation time</span></li><li><span class="impact-dot"></span>Rep reviews and approves the output before it is filed, taking minutes rather than 30</li><li><span class="impact-dot"></span><strong>Data accuracy improves</strong> as manual entry is replaced by AI extraction with rep sign-off <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Data entry error rate</span></li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">FAQ Discovery</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>The same objections appear <strong>across hundreds of calls monthly</strong>. Senior reps know the answers. <strong>New reps figure it out on their own</strong>, nothing is captured systematically.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Common advisor objections <strong>catalogued across all calls</strong></li><li><span class="impact-dot"></span>Patterns visible to the <strong>whole team</strong>, not just experienced reps</li><li><span class="impact-dot"></span>Training material updates from <strong>live call data continuously</strong></li></ul></td>
+            <td class="uc-solution">Extracts and catalogues common advisor questions and objections across all calls into a continuously updated knowledge base accessible to the full team.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EBF0FB;color:#2D5FA6;border:1px solid #2D5FA622;white-space:nowrap">⇄ Flexibility</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Common advisor objections <strong>catalogued across all calls</strong></li><li><span class="impact-dot"></span>Patterns visible to the <strong>whole team</strong>, not just experienced reps</li><li><span class="impact-dot"></span>Training material updates from <strong>live call data continuously</strong></li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Coaching Agent</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Coaching is <strong>manager-dependent and inconsistent</strong>. Some reps get regular feedback; others go <strong>weeks without any</strong> as the team grows.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every advisor gets <strong>feedback tied to their own call patterns</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Coaching sessions per rep per month</span></li><li><span class="impact-dot"></span>New reps reach productivity faster with <strong>structured, data-driven guidance</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Time-to-productivity for new reps</span></li><li><span class="impact-dot"></span>Common objections handled more <strong>consistently across the team</strong></li></ul></td>
+            <td class="uc-solution">Analyzes individual rep call patterns to generate personalized coaching recommendations tied to each rep's own performance data.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Every <strong>corp dev rep</strong> gets feedback tied to their own call patterns <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Coaching sessions per rep per month</span></li><li><span class="impact-dot"></span>New reps reach productivity faster with <strong>structured, data-driven guidance</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Time-to-productivity for new reps</span></li><li><span class="impact-dot"></span>Common objections handled more <strong>consistently across the team</strong></li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -756,18 +756,18 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
       <div class="stage-body">
       <table class="uc-table">
         <thead><tr>
-          <th style="width:20%">Use Case</th><th style="width:46%">Why It Matters</th><th style="width:34%">Impact</th>
+          <th style="width:16%">Use Case</th><th style="width:28%">Why It Matters</th><th style="width:28%">AI Solution</th><th style="width:28%">Impact</th>
         </tr></thead>
         <tbody>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Deal Closure Scoring</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Reps manage their pipeline <strong>by intuition</strong>. <strong>Stalled deals go unnoticed</strong> until the close window has passed.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Every active deal carries a <strong>health score and a recommended next action</strong></li><li><span class="impact-dot"></span>Stalling deals flagged <strong>while there is still time to act</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: At-risk deal recovery rate</span></li><li><span class="impact-dot"></span>Pipeline forecasts run on <strong>model-weighted probabilities</strong>, not rep estimates <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Forecast accuracy %</span></li></ul></td>
+            <td class="uc-solution">ML model scores every active deal on close probability and health. Flags stalling deals and recommends the next best action in real time.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Stalling deals flagged <strong>while there is still time to act</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: At-risk deal recovery rate</span></li><li><span class="impact-dot"></span>Pipeline forecasts run on <strong>model-weighted probabilities</strong>, not rep estimates <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Forecast accuracy %</span></li><li><span class="impact-dot"></span>Every active deal carries a <strong>health score and a recommended next action</strong></li></ul></td>
           </tr>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Deal Loss Analysis &amp; Re-engagement</div><span class="fn fn-cd">Corp Dev</span></td>
             <td>Lost deal notes range from two words to a paragraph with <strong>no standard format</strong>. <strong>Re-engagement is a calendar rule</strong>, not tied to why the deal was actually lost.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Loss reasons <strong>extracted and categorized</strong> from freeform notes automatically <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Loss reason classification accuracy</span></li><li><span class="impact-dot"></span>Re-engagement timed to when the <strong>original objection is most reversible</strong></li><li><span class="impact-dot"></span>Win-back rate tracked by loss type <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Win-back conversion rate by loss category</span></li></ul></td>
+            <td class="uc-solution">NLP extracts and classifies loss reasons from rep notes. Scores re-engagement potential and triggers personalized outreach timed to when the original objection is most reversible.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EBF0FB;color:#2D5FA6;border:1px solid #2D5FA622;white-space:nowrap">⇄ Flexibility</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Loss reasons <strong>extracted and categorized</strong> from rep notes automatically <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Loss reason classification accuracy</span></li><li><span class="impact-dot"></span>Re-engagement timed to when the <strong>original objection is most reversible</strong></li><li><span class="impact-dot"></span>Win-back rate tracked by loss type <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Win-back conversion rate by loss category</span></li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -791,13 +791,13 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
     <div class="group-body">
       <table class="uc-table">
         <thead><tr>
-          <th style="width:22%">Use Case</th><th style="width:44%">Why It Matters</th><th style="width:34%">Impact</th>
+          <th style="width:18%">Use Case</th><th style="width:28%">Why It Matters</th><th style="width:26%">AI Solution</th><th style="width:28%">Impact</th>
         </tr></thead>
         <tbody>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">AI Security Screening &amp; Filtering</div><span class="fn fn-inv">Investment</span></td>
-            <td>The investment committee screens a <strong>large universe of potential investments</strong> against defined criteria. Filtering and ranking is largely done without AI today. Philip confirmed the use case is both <strong>relevant and feasible for enhancement</strong>.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Investment universe screened against <strong>defined criteria without analyst involvement</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Securities screened per analyst hour</span></li><li><span class="impact-dot"></span>Analysts spend time on <strong>securities that passed the screen</strong>, not running it</li><li><span class="impact-dot"></span>Coverage increases as time shifts from <strong>filtering to analysis</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Coverage expansion %</span></li></ul></td>
+            <td>The investment committee screens a <strong>large universe of potential investments</strong> against defined criteria. Filtering and ranking is largely done without AI today. Phil confirmed the use case is both <strong>relevant and feasible for enhancement</strong>.</td>
+            <td class="uc-solution">Screens a defined investment universe against mandate criteria using FactSet and Bloomberg data feeds. Ranks securities by weighted factors and surfaces a qualified shortlist for analyst review.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F0EBF8;color:#6B3FA0;border:1px solid #6B3FA022;white-space:nowrap">✦ Quality</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Investment universe screened against <strong>defined criteria without employee oversight</strong> <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Securities screened per analyst hour</span></li><li><span class="impact-dot"></span>Analysts spend time on <strong>securities that passed the screen</strong>, not running it</li><li><span class="impact-dot"></span>Analysts assess <strong>more of the investment universe</strong> by focusing only on securities that passed the screen <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Coverage expansion %</span></li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -819,13 +819,13 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
     <div class="group-body">
       <table class="uc-table">
         <thead><tr>
-          <th style="width:22%">Use Case</th><th style="width:44%">Why It Matters</th><th style="width:34%">Impact</th>
+          <th style="width:18%">Use Case</th><th style="width:28%">Why It Matters</th><th style="width:26%">AI Solution</th><th style="width:28%">Impact</th>
         </tr></thead>
         <tbody>
           <tr>
             <td><div style="font-weight:600;color:var(--ink);margin-bottom:3px">Advisor-Specific Ad Campaign Generator</div><span class="fn fn-mkt">Marketing</span></td>
             <td>The marketing team <strong>can't personalize campaigns for every advisor manually</strong>. Generic segments perform <strong>significantly below advisor-specific targeting</strong>.</td>
-            <td><ul class="impact-list"><li><span class="impact-dot"></span>Each advisor gets a <strong>campaign built around their name, brand, and audience</strong></li><li><span class="impact-dot"></span>Campaign setup time drops <strong>from days to minutes</strong> per advisor <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Campaign setup time per advisor</span></li><li><span class="impact-dot"></span>Marketing scales to the <strong>full advisor book</strong> without adding headcount <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Campaigns deployed per month</span></li></ul></td>
+            <td class="uc-solution">Generates personalized ad campaigns for each advisor using their profile, brand, and target client audience. Deploys to social platforms and tracks leads in HubSpot.<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:6px"><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#F9F3E8;color:#C49A3C;border:1px solid #C49A3C22;white-space:nowrap">↑ Revenue</span><span style="font-size:9px;font-weight:700;padding:2px 7px;background:#EAF4F2;color:#1A8577;border:1px solid #1A857722;white-space:nowrap">↓ Cost</span></div></td><td><ul class="impact-list"><li><span class="impact-dot"></span>Each advisor gets a <strong>campaign built around their name, brand, and audience</strong></li><li><span class="impact-dot"></span>Campaign setup time drops <strong>from days to minutes</strong> per advisor <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Campaign setup time per advisor</span></li><li><span class="impact-dot"></span>Marketing scales to the <strong>full advisor book</strong> without adding headcount <span style="font-size:10px;color:var(--ink3);font-weight:500;margin-left:2px;font-style:italic">KPI: Campaigns deployed per month</span></li></ul></td>
           </tr>
         </tbody>
       </table>
@@ -840,12 +840,51 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
 <div id="p4" class="section-dark">
 <div class="gov-inner">
 
-  <div class="eyebrow">Status as of March 2026</div>
-  <h1>Where We Stand<br><em style="color:var(--gold)">And What Comes Next</em></h1>
-  <p class="lead" style="margin-bottom:48px">Ten use cases are complete. Six are in active development. All specifications are on track to be finished by end of April. Three decisions determine what gets built next.</p>
+  <div class="eyebrow">After Phase 2 · April 2026</div>
+  <h1>What's Next<br><em style="color:var(--gold)">Three Decisions Before We Build</em></h1>
+  <p class="lead" style="margin-bottom:48px">All 15 use cases are in progress. Specifications complete by end of April. These three decisions need to be made before anything gets built.</p>
 
-  <!-- STATUS GRID -->
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.08);margin-bottom:1px">
+  <!-- THREE DECISIONS -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.08)">
+
+    <div style="background:rgba(255,255,255,0.04);padding:32px 28px">
+      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px">Decision 1</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">What use cases need priority?</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Inscend is already sequencing toward the highest-value use cases. As we move into the build phase, we want to confirm this aligns with your priorities or whether any specific use cases should be accelerated.</p>
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">For Matt's input</div>
+        <div style="font-size:12px;color:var(--gold);line-height:1.6">Are there use cases you want live sooner, whether for revenue impact, operational urgency, or a specific function's needs?</div>
+      </div>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.04);padding:32px 28px;border-left:1px solid rgba(255,255,255,0.06);border-right:1px solid rgba(255,255,255,0.06)">
+      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px">Decision 2</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Build structure around ongoing work</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">The work is moving. It now needs a formal home as we head into the build phase — clear ownership, a defined cadence, and visibility at the executive level.</p>
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">For Curtis and Matt to align on</div>
+        <div style="font-size:12px;color:var(--teal);line-height:1.6">What governance model makes sense for Optimize? Curtis to recommend the right structure before the first system goes live.</div>
+      </div>
+    </div>
+
+    <div style="background:rgba(255,255,255,0.04);padding:32px 28px">
+      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:12px">Decision 3</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Is governance in place before launch?</div>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Governance needs to exist before any system goes live. Designing it afterward is how gaps get created.</p>
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">Our recommendation</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.45);line-height:1.6">Covers risk tiers, registry, KPI thresholds, and a training plan. Can run alongside early build work.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <hr style="border-color:rgba(255,255,255,0.08);margin:48px 0 40px">
+
+  <h2 style="margin-bottom:6px;color:#fff">Where We Stand</h2>
+  <p style="color:rgba(255,255,255,0.4);font-size:13px;margin-bottom:28px">Ten use cases complete. Six in active development. All specifications on track for end of April.</p>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.08);margin-bottom:1px">
 
     <!-- COMPLETED -->
     <div style="background:rgba(255,255,255,0.04);padding:36px 32px">
@@ -881,45 +920,7 @@ footer p{font-size:11px;color:rgba(255,255,255,0.3)}
 
   </div>
 
-  <hr style="border-color:rgba(255,255,255,0.08);margin:48px 0 40px">
-
-  <!-- THREE DECISIONS -->
-  <h2 style="margin-bottom:6px;color:#fff">Three Decisions to Make</h2>
-  <p style="color:rgba(255,255,255,0.4);font-size:13px;margin-bottom:28px">Specifications wrap by end of April. These three calls determine what gets built next.</p>
-
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.08)">
-
-    <div style="background:rgba(255,255,255,0.04);padding:32px 28px">
-      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px">Decision 1</div>
-      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Any use cases you want prioritized first?</div>
-      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Inscend is already sequencing toward the highest-value use cases, KYC automation and the contact data foundation rank highest on value and readiness. As we move into the build phase, we want to confirm this aligns with your priorities or whether any specific use cases should be accelerated.</p>
-      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
-        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">For Matt's input</div>
-        <div style="font-size:12px;color:var(--gold);line-height:1.6">Are there use cases you want live sooner, whether for revenue impact, operational urgency, or a specific function's needs?</div>
-      </div>
-    </div>
-
-    <div style="background:rgba(255,255,255,0.04);padding:32px 28px;border-left:1px solid rgba(255,255,255,0.06);border-right:1px solid rgba(255,255,255,0.06)">
-      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px">Decision 2</div>
-      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Activate the AI Lead role</div>
-      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Optimize already has an AI Lead. He needs to be formally empowered to own the build roadmap, coordinate across functions, and chair a Steering Committee before the first system goes live.</p>
-      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
-        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">Our recommendation</div>
-        <div style="font-size:12px;color:var(--teal);line-height:1.6">Form the Steering Committee now, Matt, COO, CCO, and two function heads. Monthly cadence, starting Q2.</div>
-      </div>
-    </div>
-
-    <div style="background:rgba(255,255,255,0.04);padding:32px 28px">
-      <div style="font-size:9px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:12px">Decision 3</div>
-      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.2;margin-bottom:12px">Is governance in place before launch?</div>
-      <p style="font-size:12.5px;color:rgba(255,255,255,0.5);line-height:1.65;margin-bottom:16px">Governance needs to exist before any system goes live. Designing it afterward is how gaps get created.</p>
-      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px">
-        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.25);margin-bottom:6px">Our recommendation</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.45);line-height:1.6">Covers risk tiers, registry, KPI thresholds, and a training plan. Can run alongside early build work.</div>
-      </div>
-    </div>
-
-  </div>
+  
 
 </div>
 </div>
